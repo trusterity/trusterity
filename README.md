@@ -13,8 +13,8 @@ We protect people, brands and operations from **AI-driven fraud, impersonation a
 | | |
 |---|---|
 | 🛡️ **[T-Frame](https://trusterity.io/t-frame?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)**: prevent | Real-time protection where people read, click and pay. [Free for Chrome](https://chromewebstore.google.com/detail/hnbgfnkbjmblajmfifcpkdlnmddokpki?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027) |
-| 📡 **Monitor**: detect | Early signals of brand abuse, fraud campaigns and disinformation |
-| 🔎 **Investigate**: investigate | Deep digital investigations, from fragments to full cases |
+| 📡  **[Monitor](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Early signals of brand abuse, fraud campaigns and disinformation |
+| 🔎 **[Investigate](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Deep digital investigations, from fragments to full cases |
 | 🏦 **[TrustDefender](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Impersonation and scam defence for financial services |
 
 #### Free for your company
