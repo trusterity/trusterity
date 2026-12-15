@@ -2,7 +2,7 @@
 
 ### Hi, we're Trusterity 👋
 
-We protect people, brands and operations from **AI-driven fraud, impersonation and disinformation**, across email, messengers, the web and voice. Our roots are in more than a decade of digital investigations and OSINT.
+We protect people, brands and operations from **AI-driven scam, fraud, impersonation and disinformation**, across email, messengers and the web. Our roots are in more than a decade of digital investigations and OSINT.
 
 > [!TIP]
 > **🎁 Scam-Free 2027 is our holiday gift to you.** Five free scam checks for your AI agent, plus the main gift, [T-Frame for Chrome](https://chromewebstore.google.com/detail/hnbgfnkbjmblajmfifcpkdlnmddokpki?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027).
