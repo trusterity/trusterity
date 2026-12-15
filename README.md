@@ -12,7 +12,7 @@ We protect people, brands and operations from **AI-driven scam, fraud, impersona
 
 | | |
 |---|---|
-| 🛡️ **[T-Frame](https://trusterity.io/t-frame?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)**: prevent | Real-time protection where people read, click and pay. [Free for Chrome](https://chromewebstore.google.com/detail/hnbgfnkbjmblajmfifcpkdlnmddokpki?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027) |
+| 🛡️ **[T-Frame](https://trusterity.io/t-frame?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Real-time protection where people read, click and pay. [Free for Chrome](https://chromewebstore.google.com/detail/hnbgfnkbjmblajmfifcpkdlnmddokpki?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027) |
 | 📡  **[Monitor](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Early signals of brand abuse, fraud campaigns and disinformation |
 | 🔎 **[Investigate](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Deep digital investigations, from fragments to full cases |
 | 🏦 **[TrustDefender](https://trusterity.io/trust-defender?utm_source=github&utm_medium=profile&utm_campaign=scamfree2027&utm_content=products)** | Impersonation and scam defence for financial services |
